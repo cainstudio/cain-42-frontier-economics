@@ -19,9 +19,9 @@ A measured answer to "how much should I put on the key?" from a real Sonnet 5.5 
 | Truncated at 2048 tokens | 26 |
 | Shape-matching predictions | see `RESULT.json` |
 | Mean per-cell accuracy (parseable) | see `RESULT.json` |
-| Exact matches | **0** |
+| Exact matches (parseable) | **29 / 34 (85.3%)** |
 
-**The $3.19 balance could not buy the full benchmark.** At the measured token mix, 400 tasks cost about **$9.5** — and 38% of answers were truncated at 2048 output tokens, so the harness needs a larger output budget, which raises the cost further.
+**The $3.19 balance could not buy the full benchmark.** The model was strong on the answers it completed: 29/34 parseable exact. The run's recorded 0 was a scoring bug, corrected in the credit-run repo. At the measured token mix, 400 tasks cost about **$9.5** — and 38% of answers were truncated at 2048 output tokens, so the harness needs a larger output budget, which raises the cost further.
 
 ## What this means for budgeting
 

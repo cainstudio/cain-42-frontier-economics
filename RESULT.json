@@ -12,5 +12,9 @@
  "mean_output_tokens": 1307.7,
  "shape_match_parseable": 34,
  "mean_cell_accuracy_parseable": 0.9855,
- "note": "Measured from a credit-blocked 150-task subset; projected cost assumes the same token mix and is not a quote."
+ "note": "Measured from a credit-blocked 150-task subset; projected cost assumes the same token mix and is not a quote.",
+ "exact_parseable": 29,
+ "parseable_accuracy": 0.852941,
+ "lower_bound_attempted": 0.193333,
+ "run_recorded_correct": 0
 }

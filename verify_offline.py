@@ -10,6 +10,7 @@ def main():
     if r["credit_blocked"]!=82: f.append("credit")
     if r["projected_400_usd"]<4.0: f.append("projection")
     if r["mean_cell_accuracy_parseable"]<0 or r["mean_cell_accuracy_parseable"]>1: f.append("cell acc")
+    if r.get("exact_parseable")!=29: f.append("exact parseable")
     print(json.dumps({"answered":r["answered"],"parseable":r["parseable"],"cost":r["spend_usd"],
                       "cost_per_answered":r["cost_per_answered_usd"],"projected_400":r["projected_400_usd"],
                       "shape_match":r["shape_match_parseable"],"cell_acc":r["mean_cell_accuracy_parseable"],"fails":f},indent=1))
