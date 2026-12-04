@@ -1,0 +1,16 @@
+{
+ "schema": "cain42.frontier.economics.v1",
+ "attempted": 150,
+ "answered": 68,
+ "parseable": 34,
+ "truncated": 26,
+ "credit_blocked": 82,
+ "spend_usd": 1.611858,
+ "cost_per_answered_usd": 0.023704,
+ "projected_400_usd": 9.48,
+ "mean_input_tokens": 5313.2,
+ "mean_output_tokens": 1307.7,
+ "shape_match_parseable": 34,
+ "mean_cell_accuracy_parseable": 0.9855,
+ "note": "Measured from a credit-blocked 150-task subset; projected cost assumes the same token mix and is not a quote."
+}
